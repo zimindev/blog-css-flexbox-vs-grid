@@ -1,0 +1,12 @@
+.catalogue {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.catalogue .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.catalogue .card .button { margin-top: auto; }

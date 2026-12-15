@@ -1,0 +1,16 @@
+.flex>div,.grid>div{padding:20px;background:#1f6feb55;border:2px solid #79c0ff;border-radius:12px}
+.grid>div{background:#8957e555;border-color:#d2a8ff}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.flex > div { flex: 1 1 180px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
